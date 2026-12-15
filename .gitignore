@@ -1,0 +1,21 @@
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Java build files
+target/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Environment files
+.env
