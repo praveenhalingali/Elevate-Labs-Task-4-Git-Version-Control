@@ -74,3 +74,35 @@ git branch
 
 Created README.md, .gitignore and execution-logs.md.
 
+## Step 7: Connect to GitHub
+```bash
+git remote add origin <GitHub repository URL>
+```
+
+## Step 8: Push Branches
+```bash
+git push -u origin main
+git push -u origin dev
+git push -u origin feature
+```
+
+## Step 9: Pull Requests
+- PR #1: feature into main (accidental initial merge).
+- PR #2: feature into dev.
+- PR #3: dev into main.
+
+All three pull requests were merged successfully.
+
+## Step 10: Git Tag
+```bash
+git tag -a v1.0.0 -m "Task 4 - Initial release"
+git push origin v1.0.0
+git tag
+```
+
+## Step 11: Final Verification
+Verified repository branches, commit history, GitHub pull requests and project documentation.
+
+## Step 12: Screenshots
+Captured screenshots of Git commands, branches, pull requests, Git tag and project files.
+
